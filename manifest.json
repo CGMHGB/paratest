@@ -1,0 +1,23 @@
+{
+  "name": "蟲蟲答題卡・寄生蟲考前刷題",
+  "short_name": "蟲蟲答題卡",
+  "description": "寄生蟲學分單元敘述答題與考前重點快問快答 iOS PWA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#0F766E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
